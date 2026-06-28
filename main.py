@@ -1,6 +1,7 @@
 import os
 import json
 import requests
+import streamlit as st
 
 from dotenv import load_dotenv
 
@@ -10,7 +11,8 @@ from prompts import SYSTEM_PROMPT
 
 load_dotenv()
 
-OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY")
+# Works locally (.env) and on Streamlit Cloud (Secrets)
+OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY") or st.secrets["OPENROUTER_API_KEY"]
 
 MODEL = "openrouter/auto"
 
