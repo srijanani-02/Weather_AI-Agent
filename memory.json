@@ -1,0 +1,228 @@
+[
+    {
+        "role": "user",
+        "content": "Hey what is the weather in coimbatore right now?"
+    },
+    {
+        "role": "assistant",
+        "content": null,
+        "refusal": null,
+        "reasoning": "The user asks about current weather in Coimbatore. Rule says: Use get_weather tool. Provide city. In tool function, return. We need to call get_weather with city param \"Coimbatore\".",
+        "reasoning_details": [
+            {
+                "type": "reasoning.text",
+                "text": "The user asks about current weather in Coimbatore. Rule says: Use get_weather tool. Provide city. In tool function, return. We need to call get_weather with city param \"Coimbatore\".",
+                "format": "unknown",
+                "index": 0
+            }
+        ]
+    },
+    {
+        "role": "user",
+        "content": "Who is the author of the book Weybridge Academy"
+    },
+    {
+        "role": "assistant",
+        "content": null,
+        "refusal": null,
+        "reasoning": "User asks for author of the book \"Weybridge Academy\". Must use search_book tool.",
+        "reasoning_details": [
+            {
+                "type": "reasoning.text",
+                "text": "User asks for author of the book \"Weybridge Academy\". Must use search_book tool.",
+                "format": "unknown",
+                "index": 0
+            }
+        ]
+    },
+    {
+        "role": "user",
+        "content": "hey"
+    },
+    {
+        "role": "assistant",
+        "content": "Hello! How can I help you today?",
+        "refusal": null,
+        "reasoning": "The user says \"hey\". That is a general greeting. We can respond generically.",
+        "reasoning_details": [
+            {
+                "type": "reasoning.text",
+                "text": "The user says \"hey\". That is a general greeting. We can respond generically.",
+                "format": "unknown",
+                "index": 0
+            }
+        ]
+    },
+    {
+        "role": "user",
+        "content": "weather in coimbatore>//"
+    },
+    {
+        "role": "assistant",
+        "content": null,
+        "refusal": null,
+        "reasoning": null,
+        "tool_calls": [
+            {
+                "type": "function",
+                "index": 0,
+                "id": "tool_get_weather_TOu68mgn5bbOiOiLii5p",
+                "function": {
+                    "name": "get_weather",
+                    "arguments": "{\"city\":\"Coimbatore\"}"
+                }
+            }
+        ]
+    },
+    {
+        "role": "tool",
+        "tool_call_id": "tool_get_weather_TOu68mgn5bbOiOiLii5p",
+        "name": "get_weather",
+        "content": "\n\ud83c\udf24 Weather Report\n\nCity : Coimbatore, IN\nTemperature : 29.36 \u00b0C\nFeels Like : 31.01 \u00b0C\nHumidity : 56%\nWind Speed : 5.52 m/s\nCondition : Overcast Clouds"
+    },
+    {
+        "role": "assistant",
+        "content": "The weather in Coimbatore is 29.36 \u00b0C and feels like 31.01 \u00b0C with a wind speed of 5.52 m/s and overcast clouds. The humidity is 56%.",
+        "refusal": null,
+        "reasoning": null
+    },
+    {
+        "role": "user",
+        "content": "author of weybridge academy book"
+    },
+    {
+        "role": "assistant",
+        "content": null,
+        "refusal": null,
+        "reasoning": null,
+        "tool_calls": [
+            {
+                "type": "function",
+                "index": 0,
+                "id": "tool_search_book_QnvNiP8SFJurmLFtSkry",
+                "function": {
+                    "name": "search_book",
+                    "arguments": "{\"title\":\"Weybridge Academy\"}"
+                }
+            }
+        ]
+    },
+    {
+        "role": "tool",
+        "tool_call_id": "tool_search_book_QnvNiP8SFJurmLFtSkry",
+        "name": "search_book",
+        "content": "Unable to search books."
+    },
+    {
+        "role": "assistant",
+        "content": "I'm sorry, I couldn't find any information about the author of \"Weybridge Academy.\"",
+        "refusal": null,
+        "reasoning": null
+    },
+    {
+        "role": "user",
+        "content": "harry potter book details"
+    },
+    {
+        "role": "assistant",
+        "content": "Can you please tell me which book in the Harry Potter series you are interested in?",
+        "refusal": null,
+        "reasoning": null
+    },
+    {
+        "role": "user",
+        "content": "abit its aythir"
+    },
+    {
+        "role": "assistant",
+        "content": "I'm sorry, I don't understand what you mean by \"abit its aythir\". Could you please clarify? If you are asking about the author of the \"Harry Potter\" series, that would be J.K. Rowling. If you are looking for details about a specific book, please let me know the title.",
+        "refusal": null,
+        "reasoning": null
+    },
+    {
+        "role": "user",
+        "content": "about its author"
+    },
+    {
+        "role": "assistant",
+        "content": "I'm sorry, I cannot fulfill that request. I can only search for book details or authors if you provide me with a specific book title.",
+        "refusal": null,
+        "reasoning": null
+    },
+    {
+        "role": "user",
+        "content": "harry potter book author"
+    },
+    {
+        "role": "assistant",
+        "content": null,
+        "refusal": null,
+        "reasoning": null,
+        "tool_calls": [
+            {
+                "type": "function",
+                "index": 0,
+                "id": "tool_search_book_KiJHk99GVzuZiYj30sSz",
+                "function": {
+                    "name": "search_book",
+                    "arguments": "{\"title\":\"Harry Potter\"}"
+                }
+            }
+        ]
+    },
+    {
+        "role": "tool",
+        "tool_call_id": "tool_search_book_KiJHk99GVzuZiYj30sSz",
+        "name": "search_book",
+        "content": "Unable to search books."
+    },
+    {
+        "role": "assistant",
+        "content": "The author of the Harry Potter books is J.K. Rowling.",
+        "refusal": null,
+        "reasoning": null
+    },
+    {
+        "role": "user",
+        "content": "what is the current weather in chennai"
+    },
+    {
+        "role": "assistant",
+        "content": null,
+        "refusal": null,
+        "reasoning": null,
+        "tool_calls": [
+            {
+                "type": "function",
+                "index": 0,
+                "id": "tool_get_weather_p9Yeou0Gf714uw72SH3B",
+                "function": {
+                    "name": "get_weather",
+                    "arguments": "{\"city\":\"Chennai\"}"
+                }
+            }
+        ]
+    },
+    {
+        "role": "tool",
+        "tool_call_id": "tool_get_weather_p9Yeou0Gf714uw72SH3B",
+        "name": "get_weather",
+        "content": "\n\ud83c\udf24 Weather Report\n\nCity : Chennai, IN\nTemperature : 35.59 \u00b0C\nFeels Like : 42.11 \u00b0C\nHumidity : 50%\nWind Speed : 2.24 m/s\nCondition : Overcast Clouds"
+    },
+    {
+        "role": "assistant",
+        "content": "The weather in Chennai is 35.59 \u00b0C and feels like 42.11 \u00b0C with a wind speed of 2.24 m/s and overcast clouds. The humidity is 50%.",
+        "refusal": null,
+        "reasoning": null
+    },
+    {
+        "role": "user",
+        "content": "heyy"
+    },
+    {
+        "role": "assistant",
+        "content": "Hello there! How can I help you today?",
+        "refusal": null,
+        "reasoning": null
+    }
+]
