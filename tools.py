@@ -1,10 +1,12 @@
 import os
 import requests
+import streamlit as st
 from dotenv import load_dotenv
 
 load_dotenv()
 
-WEATHER_API_KEY = os.getenv("WEATHER_API_KEY")
+# Works locally (.env) and on Streamlit Cloud (Secrets)
+WEATHER_API_KEY = os.getenv("WEATHER_API_KEY") or st.secrets["WEATHER_API_KEY"]
 
 
 # ======================================================
@@ -25,7 +27,6 @@ def get_weather(city):
     }
 
     try:
-
         response = requests.get(url, params=params)
 
         if response.status_code != 200:
